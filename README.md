@@ -6,9 +6,12 @@ PolicyFlow is a responsive frontend demonstration for managing insurance policie
 
 Open `index.html` in a browser. The application also works on a static web host. No package installation or database is needed.
 
+Open `mobile.html` for a phone-sized interactive preview. The dashboard also has a Mobile view link. On a phone, the main application adapts to the screen automatically.
+
 ## Files
 
 - `index.html` contains the page structure.
+- `mobile.html` provides the interactive phone preview.
 - `styles.css` contains the responsive layout and themes.
 - `app.js` contains the sample data and application interactions.
 - `docs/Project_Report.docx` contains the project report.
